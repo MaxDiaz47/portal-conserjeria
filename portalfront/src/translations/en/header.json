@@ -1,0 +1,16 @@
+{
+    "header": {
+        "visits": "Visits",
+        "vehicles": "Vehicles",
+        "delivery": "Delivery",
+        "messaging": "Messaging",
+        "logout": "Log Out"
+    },
+
+    "visits-dropdown": {
+        "nameScan": "Scanning of ID card via document",
+        "nameManual": "Manual entry",
+        "descriptionScan" : "Upload a document with the image of your ID card and our system will automatically process it and make the entrance to the building",
+        "descriptionManual" : "Manually enter the required visitor information in the form provided."
+    }
+}

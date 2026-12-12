@@ -1,0 +1,28 @@
+# Dependencias
+node_modules/
+
+# Variables de entorno y credenciales (nunca subirlas)
+.env
+.env.*
+!.env.example
+portalapi/natural-pipe-*.json
+*-service-account*.json
+
+# Logs, cobertura y builds
+*.log
+coverage/
+.nyc_output/
+build/
+dist/
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Archivos que no son parte de este proyecto
+Courses.jsx
+Leave_Host.txt
+
+# Prototipos iniciales (reemplazados por portalapi y portalfront)
+fronted/
+backend/

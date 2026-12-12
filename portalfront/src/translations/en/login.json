@@ -1,0 +1,19 @@
+{
+    "loginAlert": {
+        "wrongCredentials": "Incorrect email or password. Please try again.",
+        "closeButton": "Close"
+    },
+
+    "title": {
+        "titleAdmin": "Log in as administrator",
+        "titleJanitor": "Log in as a janitor"
+    },
+
+    "form": {
+        "email": "Email",
+        "password": "Password",
+        "sign-button": "Sign In",
+        "admin-button": "Administrator",
+        "janitor-button": "Janitor"
+    }
+}

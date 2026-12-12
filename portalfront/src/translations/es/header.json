@@ -1,0 +1,16 @@
+{
+    "header": {
+        "visits": "Visitas",
+        "vehicles": "Vehículos",
+        "delivery": "Delivery",
+        "messaging": "Mensajería",
+        "logout": "Cerrar sesión"
+    },
+
+    "visits-dropdown": {
+        "nameScan": "Escaneo de carnet de identidad vía documento",
+        "nameManual": "Ingreso manual",
+        "descriptionScan" : "Sube un documento con la imagen del carnet de identidad y nuestro sistema se encargará de procesarlo automáticamente e hacer el ingreso.",
+        "descriptionManual" : "Ingresa manualmente la información requerida de la visita en el formulario provisto."
+    }
+}

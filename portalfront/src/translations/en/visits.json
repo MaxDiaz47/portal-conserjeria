@@ -1,0 +1,27 @@
+{
+    "visitScan": {
+        "title": "Visitor entry by scanner",
+        "instructions" : "Instructions: Upload a clear, cropped photo showing only the ID card to obtain the full name, rut and birthdate. Please make sure to leave a minimum margin at the edge of the ID card and avoid cropping it inside the image.",
+        "image": "Upload image",
+        "menuButton": "Back to Menu",
+        "apartment" : "Apartment:",
+        "janitorName" : "Janitor's name:",
+        "janitorLastname" : "Janitor's lastname:",
+        "registerButton" : "Register visitor",
+        "isFrequent" : "Frequent visitor registered",
+        "notFrequent" : "Not frequent visitor registered",
+        "emptyAlert": "No empty spaces can be left"
+    },
+    "visitsManual": {
+        "title": "Manual visitor entry",
+        "description": "Enter the visit data, remember to enter valid data and do not leave empty fields.",
+        "names": "NAMES",
+        "lastnames": "LASTNAMES",
+        "rutInfo": "Dotted, hyphenated and with verifying digit",
+        "birthdate":"BIRTHDATE",
+        "menuButton": "Back to Menu",
+        "apartment" : "APARTMENT:",
+        "registerButton" : "Register visitor"
+    }
+    
+}

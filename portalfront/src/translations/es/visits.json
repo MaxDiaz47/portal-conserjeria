@@ -1,0 +1,26 @@
+{
+    "visitScan": {
+        "title": "Ingreso de visitas mediante escáner",
+        "instructions" : "Instrucciones: Suba un foto clara y recortada donde solo aparezca el carnet de identidad para obtener el nombre completo, rut y fecha de nacimiento. Por favor, asegúrese de dejar un margen mínimo al borde del carnet de identidad y evite recortarlo dentro de la imagen.",
+        "image": "Subir imagen",
+        "menuButton": "Volver al Menú",
+        "apartment" : "Departamento:",
+        "janitorName" : "Nombre del Conserje:",
+        "janitorLastname" : "Apellido del Conserje:",
+        "registerButton" : "Registrar visita",
+        "isFrequent" : "Visita frecuente registrada",
+        "notFrequent" : "Visita no frecuente añadida",
+        "emptyAlert": "No se pueden dejar espacios en blanco"
+    }, 
+    "visitsManual": {
+        "title": "Ingreso de visitas manual",
+        "description" : "Ingrese los datos de la visita, recuerde ingresar datos válidos y no dejar campos en blanco.",
+        "names": "NOMBRE(S)",
+        "lastnames": "APELLIDO(S)",
+        "rutInfo": "Con puntos, con guion y digito verificador",        
+        "birthdate":"FECHA DE NACIMIENTO",
+        "menuButton": "Volver al Menú",
+        "apartment" : "DEPARTAMENTO:",
+        "registerButton" : "Registrar visita"
+    }
+}

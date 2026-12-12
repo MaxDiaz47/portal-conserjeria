@@ -1,0 +1,19 @@
+{
+    "loginAlert": {
+        "wrongCredentials": "Correo electrónico o contraseña incorrectos. Por favor, inténtalo de nuevo.",
+        "closeButton": "Cerrar"
+    },
+
+    "title": {
+        "titleAdmin": "Inicia sesión como administrador",
+        "titleJanitor": "Inicia sesión como conserje"
+    },
+
+    "form": {
+        "email": "Correo electrónico",
+        "password": "Contraseña",
+        "sign-button": "Iniciar Sesión",
+        "admin-button": "Administrador",
+        "janitor-button": "Conserje"
+    }
+}
